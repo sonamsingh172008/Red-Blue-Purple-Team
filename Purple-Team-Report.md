@@ -225,7 +225,8 @@ This process helps both teams understand how security weaknesses can be identifi
 
 ## 9. Assessment Results
 
-| Assessment area	| Result |
+| Assessment area | Result |
+|---|---|
 | Red Team findings reviewed	| Completed |
 | Network evidence investigated	| Completed |
 | DNS activity reviewed	| Completed |
