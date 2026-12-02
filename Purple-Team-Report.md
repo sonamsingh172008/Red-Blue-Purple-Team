@@ -27,10 +27,14 @@ The main objectives of this assessment were:
 |---|---|
 | Wireshark | Analyse captured network traffic |
 | `stealer.pcap` | Investigate suspicious network activity |
-| Elastic Security | Detection-rule configuration review |
+| Elastic Security | Detection-rule configuration review and execution monitoring |
 | GitHub | Store reports and detection-rule files |
 
-Elastic Security was accessed during the final validation stage. All three detection rules were confirmed enabled. Successful scheduled executions were verified for Windows Credential Stuffing Detection and PowerShell Script Block Monitoring. Actual detection accuracy remains unverified.
+Elastic Security was accessed during the final validation stage. Three exported detection-rule configurations were reviewed as part of this assessment.
+
+On December 2, 2026, the Kibana Detection Rules page displayed seven custom detection rules, all showing a latest execution response of Succeeded.
+
+This confirms successful rule execution but does not independently establish detection accuracy or successful alert generation.
 
 ## 4. Red Team Findings Reviewed
 
@@ -105,25 +109,30 @@ This rule looks for repeated failed Windows login attempts.
 
 This rule monitors PowerShell script-block activity.
 
-All three exported detection-rule configurations were enabled. Successful scheduled executions were confirmed for Windows Credential Stuffing Detection and PowerShell Script Block Monitoring. The displayed executions generated zero alerts. Execution results for Sysmon DNS Monitoring were not independently verified.
+All three exported detection-rule configurations were enabled. During the latest validation on December 2, 2026, all seven custom detection rules displayed a latest execution response of Succeeded in Kibana.
 
-##  Detection Rule Validation Results
+## Detection Rule Validation Results
 
-The three Elastic detection rules were enabled and reviewed through the Detection Rules (SIEM) interface.
+The three Elastic detection-rule configurations reviewed for this project were enabled.
 
-### Execution Results
+During the latest validation on December 2, 2026, the Kibana Detection Rules page displayed seven custom detection rules.
 
-- **Windows Credential Stuffing Detection:** Recent scheduled executions completed successfully. An earlier execution gap was marked as filled, with 100% event-time coverage.
-- **PowerShell Script Block Monitoring:** Recent scheduled executions completed successfully. An earlier execution gap was also marked as filled, with 100% event-time coverage.
-- **Sysmon DNS Monitoring:** Enabled. Its detection accuracy and alert generation were not independently confirmed in this validation.
+All seven displayed a latest execution response of **Succeeded**.
 
 ### Observations
 
-The reviewed execution records showed successful scheduled runs. However, zero alerts were created in the displayed executions. Successful execution confirms that the rules ran without reported errors; it does not independently prove that they detect every intended suspicious activity.
+- Windows Credential Stuffing Detection: Succeeded.
+- PowerShell Script Block Monitoring: Succeeded.
+- Windows Credential Stuffing Threshold Detection: Succeeded.
+- Sysmon DNS Query Monitoring: Succeeded.
+- Suspicious PowerShell Command Indicators: Succeeded.
+- PowerShell Exploitation Detection: Succeeded.
+- DNS Tunnelling Detection: Succeeded.
 
-### Conclusion
+Successful execution confirms that the rules ran without reported execution errors. It does not independently prove that they detect every intended suspicious activity.
 
-The Elastic detection rules were enabled and their execution status was reviewed. The available results confirmed successful execution for the Windows Credential Stuffing and PowerShell Script Block Monitoring rules. Further testing with relevant security events would be required to confirm detection accuracy.
+The displayed execution results did not establish successful detection of real malicious activity. Further controlled testing would be required to validate detection accuracy and alert generation.
+
 
 ## 6. Purple Team Detection Gap Analysis
 
@@ -216,16 +225,16 @@ This process helps both teams understand how security weaknesses can be identifi
 
 ## 9. Assessment Results
 
-| Assessment area | Result |
-|---|---|
-| Red Team findings reviewed | Completed |
-| Network evidence investigated | Completed |
-| DNS activity reviewed | Completed |
-| Three detection-rule configurations reviewed | Completed |
-| Detection gaps identified | Completed |
-| Live alert generation | No alerts in reviewed executions; detection accuracy not verified |
-| Practical detection accuracy | Not verified |
-| Detection improvement recommendations | Completed |
+| Assessment area	| Result |
+| Red Team findings reviewed	| Completed |
+| Network evidence investigated	| Completed |
+| DNS activity reviewed	| Completed |
+| Three detection-rule configurations reviewed |	Completed |
+| Seven custom rules' latest execution status checked	| All Succeeded |
+| Detection gaps identified	| Completed |
+| Practical detection accuracy |	Not verified |
+| Actual alert generation through controlled testing	| Not verified |
+| Detection improvement recommendations |	Completed |
 
 ## 10. Conclusion
 
@@ -239,6 +248,5 @@ The main lesson from this project is that creating detection rules is only one p
 
 Although live alert generation could not be verified during this assessment, the investigation and configuration review provided a foundation for improving detection coverage and collaboration between Red and Blue Teams.
 
-**Overall Project Status:** Red Team findings reviewed, Blue Team investigation documented, and Purple Team improvement recommendations prepared. All three detection rules were enabled, and successful executions were confirmed for two rules. Practical detection accuracy remains to be validated.
-
+## Overall Project Status: Red Team findings reviewed, Blue Team investigation documented, and Purple Team improvement recommendations prepared. Three exported detection-rule configurations were reviewed, and all seven custom detection rules displayed successful latest execution responses during the December 2, 2026 validation. Practical detection accuracy and alert generation through controlled testing remain to be validated.
 
