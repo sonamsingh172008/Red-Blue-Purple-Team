@@ -227,15 +227,16 @@ This process helps both teams understand how security weaknesses can be identifi
 
 | Assessment area | Result |
 |---|---|
-| Red Team findings reviewed	| Completed |
-| Network evidence investigated	| Completed |
-| DNS activity reviewed	| Completed |
-| Three detection-rule configurations reviewed |	Completed |
-| Seven custom rules' latest execution status checked	| All Succeeded |
-| Detection gaps identified	| Completed |
-| Practical detection accuracy |	Not verified |
-| Actual alert generation through controlled testing	| Not verified |
-| Detection improvement recommendations |	Completed |
+| Red Team findings reviewed | Completed |
+| Network evidence investigated | Completed |
+| DNS activity reviewed | Completed |
+| Three detection-rule configurations reviewed | Completed |
+| Seven custom rules' latest execution status checked | All Succeeded |
+| Detection gaps identified | Completed |
+| Practical detection accuracy | Not verified |
+| Actual alert generation through controlled testing | Not verified |
+| Detection improvement recommendations | Completed |
+
 
 ## 10. Conclusion
 
