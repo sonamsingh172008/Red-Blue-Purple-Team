@@ -237,7 +237,6 @@ This process helps both teams understand how security weaknesses can be identifi
 | Actual alert generation through controlled testing | Not verified |
 | Detection improvement recommendations | Completed |
 
-
 ## 10. Conclusion
 
 The Purple Team assessment brought together the offensive security findings and defensive investigation results.
